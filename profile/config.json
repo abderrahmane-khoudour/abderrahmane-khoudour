@@ -1,0 +1,13 @@
+{
+ "username":"abderrahmane-khoudour","name":"ABERUX",
+ "role":"Full-stack developer | AI & data enthusiast","location":"Bordj Bou Arreridj, Algeria",
+ "about":[["building a full platform for a French purchasing group","now"],["learning LLMs, RAG and LangChain","this year"],["won 1st place at Project-0","Apr 2026"],["started freelance desktop & mobile development","2024"]],
+ "stack":["TypeScript","React","Next.js","Tailwind CSS","Node.js","Python","Django","PostgreSQL","Flutter","Electron","TensorFlow","PyTorch","LangChain","Docker","Git","Figma"],
+ "achievements":[["1st","Project-0, ELEC Club, M'Sila","Apr 2026"],["1st","Hackathon Innoverse, Oran","Apr 2025"],["4th","Hackathon Kodikos, ESI SBA","Nov 2025"],["Head","Media department, Alphabit Club","2025-2026"]],
+ "projects":[
+  ["SNAAC Group","https://snaac-group.com","Platform for a French purchasing group","TypeScript",["Next.js","PostgreSQL"]],
+  ["WSN Monitor","https://github.com/abderrahmane-khoudour/esp8266-wsn-monitor","ESP8266 sensor network with live dashboard","C++",["ESP8266","ESP-NOW"]],
+  ["Ramaz Truffe","https://ramaztruffe.vercel.app","Showcase site for a truffle professional","TypeScript",["Next.js","Vercel"]],
+  ["Maison Phuket","https://www.maison-phuket.com/fr","Multilingual luxury concierge website","TypeScript",["Next.js","Sanity"]]],
+ "links":{"GitHub":"https://github.com/abderrahmane-khoudour","LinkedIn":"https://linkedin.com/in/abderrahmane-khoudour","Email":"mailto:abderrahmanekhoudour196@gmail.com","Instagram":""}
+}
